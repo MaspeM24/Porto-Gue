@@ -85,7 +85,7 @@ const experiences = [
     type: "kerja",
     role: "Teknisi printer",
     company: "CV Media Computer, Jombang",
-    period: "Jun 2022 – Okt 2026",
+    period: "Jun 2022 – Nov 2026",
     description: "Melakukan perbaikan dan pemeliharaan printer untuk memastikan perangkat berfungsi dengan baik dan optimal. Selain itu, memberikan layanan dukungan teknis kepada pelanggan dengan menjelaskan permasalahan yang terjadi serta memberikan solusi yang tepat.",
     logo: "assets/logos/media.webp",
     documentations: [
